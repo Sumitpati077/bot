@@ -1,0 +1,27 @@
+{
+  "name": "discord-bot",
+  "version": "0.0.1",
+  "description": "Personal discord bot ",
+  "keywords": [
+    "bot"
+  ],
+  "homepage": "https://github.com/Sumitpati077/bot#readme",
+  "bugs": {
+    "url": "https://github.com/Sumitpati077/bot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sumitpati077/bot.git"
+  },
+  "author": "Sumit Pati",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "discord-interactions": "^4.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
